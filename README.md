@@ -11,38 +11,68 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+### Step 1: Initial 2D Sketch and Base Geometry
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+Start a new sketch on the XY plane. Draw the main circles and bolt-hole circles using these dimensions:
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+- Center circle: 50.00 mm diameter, with a 20.00 mm inner bore.
+- Left circle: 30.00 mm diameter, with a 15.00 mm inner hole.
+- Right circle: concentric circles matching the left-side configuration.
+- Place the left and right circle centers 35.00 mm from the origin.
+- Set the vertical construction line to a 50.00 mm total span (25.00 mm from the center).
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+![Dimensioned base sketch](assets/screenshots/page-02-image-01.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+### Step 2: Applying Tangent Constraints
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+Use the Tangent constraint to connect the outer perimeters of the left and central/right circles. This creates smooth transitions for the oblong flange contour.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+![Applying a tangent constraint](assets/screenshots/page-02-image-02.png)
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+### Step 3: Mirror Function
 
-7.Use extrude option to convert 3D model from sketch
+Choose **Create > Mirror**. Select the top tangent line and side curves, then choose the central vertical axis as the mirror line to create the matching lower profile.
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
+![Mirroring the sketch profile](assets/screenshots/page-03-image-01.png)
 
-8.Use revolve option to convert 2D to 3D.
+### Step 4: Base Extrusion
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+Finish the sketch, select the closed flange profile, and use **Extrude (E)** to create the base plate. The reference uses a thickness of 10.00 mm.
+
+![Extruding the flange base](assets/screenshots/page-04-image-01.png)
+
+### Step 5: Central Cylinder Extrusion
+
+Select the top face of the central boss profile and extrude upward to create the cylindrical tower.
+
+![Creating the central cylinder](assets/screenshots/page-05-image-01.png)
+
+![Central cylinder model](assets/screenshots/page-05-image-02.png)
+
+### Step 6: Inner Hole Sketch and Cut Extrusion
+
+Create a sketch on the target face, draw the inner circle, then use an Extrude cut to make the through-hole.
+
+![Creating the inner hole](assets/screenshots/page-06-image-01.png)
+
+### Step 7: Section Analysis and Verification
+
+Use the section analysis tools to inspect internal cuts, hole depths, and wall thicknesses across the central plane. Verify that the counterbores and through-holes align with the sketch dimensions.
+
+![Section analysis of the solid](assets/screenshots/page-07-image-01.png)
+
+### Step 8: Creating the 2D Drawing and Dimensioning
+
+Choose **File > New Drawing > From Design**, select the modeled component, and place the standard orthographic views on the drawing sheet. Use the Dimension tool to add the necessary linear, radial, and diameter dimensions.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
-## OUTPUT:
-
 ## RESULT:
+The completed drawing shows the dimensioned orthographic views and an isometric view of the solid.
 
-Thus, the cut section for solid model is created.
+![Completed dimensioned drawing](assets/screenshots/page-08-image-01.png)
+
+## OUTPUT:
+Thus, the sectioning of the solid experiment has been completed successfully.
 
